@@ -1,0 +1,13 @@
+config/settings.ini
+.env
+logs/
+output/
+data/archive/
+data/rejected/
+data/incoming/
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+.validate_clean_transform_timestamp
+data/*/*.csv
